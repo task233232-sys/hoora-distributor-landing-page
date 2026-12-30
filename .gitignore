@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Generated offline copy
+/Hoora-Wholesale.html
+
+# Local planning material, supplied originals and retired artwork
+/reference/
+/landing-page-structure.md
+/design/concepts/
+/design/notes.md
+/site/assets/brand/chain.jpg
+/site/assets/brand/coat.jpg
+/site/assets/brand/wash.jpg
+/site/assets/products/hoora-range.jpg
