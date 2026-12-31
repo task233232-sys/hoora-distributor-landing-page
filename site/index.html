@@ -5,21 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#ffffff">
   <meta name="robots" content="noindex,nofollow">
-  <title>Hoora Trade Catalogue | Auto care products and wholesale prices</title>
+  <title>Hoora Auto Care | Wholesale prices for retailers</title>
   <link rel="preload" as="font" href="assets/fonts/dm-sans.woff2" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="assets/products/hoora-collection.jpg">
-  <link rel="stylesheet" href="styles.css">
-  <script src="catalogue.js" defer></script>
-  <script src="app.js" defer></script>
+  <meta name="description" content="">
+  <link rel="stylesheet" href="styles.css?v=23">
+  <script src="content.js" defer></script>
+  <script src="catalogue.js?v=9" defer></script>
+  <script src="bind.js?v=2" defer></script>
+  <script src="app.js?v=15" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#catalogue">Skip to products</a>
   <header class="header">
     <div class="wrap header-row">
-      <a href="#top" class="brand" aria-label="Hoora wholesale home"><img src="assets/brand/logo.png" width="600" height="161" alt="Hoora"></a>
+      <a href="#top" class="brand" aria-label="Hoora wholesale home"><img width="600" height="161" alt="Hoora"></a>
       <nav id="main-nav" aria-label="Main navigation">
-        <a href="#catalogue">Catalogue</a>
         <a href="#warehouse">Our warehouse</a>
+        <a href="#catalogue">Catalogue</a>
         <a href="#media">Media</a>
         <a href="#faq">FAQs</a>
       </nav>
@@ -30,49 +32,51 @@
     </div>
   </header>
   <main>
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
       <div class="wrap hero-inner">
-        <p class="eyebrow">For retailers &amp; distributors</p>
-        <h1 id="hero-title">Earn up to
-          <em><strong>30%</strong> margin</em>
-          on auto care products</h1>
-        <ul class="hero-points">
-          <li><i data-icon="trend"></i><span><strong>High-demand</strong> products</span></li>
-          <li><i data-icon="shield"></i><span><strong>Premium</strong> quality</span></li>
-          <li><i data-icon="car"></i><span><strong>5.8 crore</strong> cars in India</span></li>
-          <li><i data-icon="box"></i><span><strong>Direct</strong> from Hoora</span></li>
-        </ul>
+        <p class="retail-offer"></p>
+        <h1 id="hero-title"></h1>
+        <p class="starting-investment">
+          <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M26 14v-3a2 2 0 0 0-2-2H6a2.5 2.5 0 0 1-.5-5L21 1.8V9M3.5 6.5V25a3 3 0 0 0 3 3H24a2 2 0 0 0 2-2v-4"/>
+            <path fill="var(--highlight)" d="M28 14H21a4 4 0 0 0 0 8h7a1 1 0 0 0 1-1v-6a1 1 0 0 0-1-1Z"/>
+            <circle cx="21.5" cy="18" r="1.5" stroke="none" fill="#17150a"/>
+          </svg>
+          <span class="label"></span><strong></strong>
+        </p>
+        <ul class="hero-points" role="list" aria-label="Retailer benefits"></ul>
         <div class="hero-links">
-          <a href="#catalogue" data-range="All products" class="btn primary">View product catalogue <i data-icon="down"></i></a>
-          <button class="how" data-open="guide"><i data-icon="help"></i>How it works</button>
+          <a href="#prices" data-range="All products" class="btn primary">View wholesale prices <i data-icon="down"></i></a>
+          <button class="how" data-open="guide"></button>
         </div>
       </div>
       <div class="hero-range">
         <div class="hero-visual">
-          <img src="assets/products/hoora-collection.jpg" width="1536" height="1024" fetchpriority="high" alt="Hoora wet and dry vacuum, digital tyre inflator, car and bike care chemicals and microfiber towels">
+          <img width="1536" height="1024" fetchpriority="high" alt="">
         </div>
       </div>
     </section>
 
-    <aside class="trust" aria-label="Hoora at a glance">
+    <aside id="trust" class="trust" aria-label="Hoora at a glance">
       <ul class="wrap trust-row" role="list">
         <li>
           <svg aria-hidden="true" viewBox="0 0 48 48">
-            <path d="M10 24l3-10q1-2 4-2h13q3 0 4 2l3 10M6 20h4m27 0h4"/>
-            <path fill="currentColor" d="M6 33v5q0 2 2 2h3q2 0 2-2v-5m21 0v5q0 2 2 2h3q2 0 2-2v-5"/>
-            <path fill="var(--gold)" d="M5 34v-6q0-2 2-4l3-2h27l3 2q2 2 2 4v6q0 2-2 2H7q-2 0-2-2Z"/>
-            <path d="m10 28 4 1m19 0 4-1m-19 5 1-2h9l1 2"/>
-            <path fill="var(--gold)" stroke-width="1.6" d="M40 3q.6 5.3 5.5 6-4.9.7-5.5 6-.6-5.3-5.5-6 4.9-.7 5.5-6Z"/>
+            <path fill="var(--gold)" d="m22 3 19 10v20L22 43 3 33V13Z"/>
+            <path fill="white" d="m22 3 19 10-19 10L3 13Z"/>
+            <path d="M22 23v20M12.5 8l19 10v6M8 29l5 2.6"/>
+            <circle cx="36.5" cy="35.5" r="9" fill="white"/>
+            <path d="m32.5 35.5 2.75 2.75 5.25-5.5"/>
           </svg>
-          <span>Vehicles serviced<strong>1 lakh+</strong></span>
+          <span>Units sold <strong>2 lakh+</strong></span>
         </li>
         <li>
           <svg aria-hidden="true" viewBox="0 0 48 48">
-            <path d="m13 23-5 2-4 17 13-4 14 4 13-4-4-17-5 2M17 30v8m14-8v12"/>
-            <path fill="var(--gold)" d="M35 16c0 7.5-11 17-11 17S13 23.5 13 16a11 11 0 1 1 22 0Z"/>
-            <circle cx="24" cy="16" r="4.1" fill="white"/>
+            <path d="M7 19v23h34V19M4 42h40"/>
+            <path fill="var(--gold)" d="M12 42V27h10v15M27 27h9v8h-9Z"/>
+            <path fill="white" d="M9 6h30l5 11a5 5 0 0 1-10 0 5 5 0 0 1-10 0 5 5 0 0 1-10 0 5 5 0 0 1-10 0Z"/>
+            <path fill="var(--gold)" d="M9 6h7l-2 11a5 5 0 0 1-10 0ZM24 6h8l2 11a5 5 0 0 1-10 0Z"/>
           </svg>
-          <span>Cities across India<strong>85+</strong></span>
+          <span>Retailers across India <strong>1,000+</strong></span>
         </li>
         <li>
           <svg aria-hidden="true" viewBox="0 0 48 48">
@@ -82,18 +86,28 @@
             <path d="M38 21v.5m0 4v.5" stroke-width="2.8"/>
             <path d="M21 20q.7 5.3 6 6-5.3.7-6 6-.7-5.3-6-6 5.3-.7 6-6Z" fill="currentColor" stroke="none"/>
           </svg>
-          <span>As seen on<strong>Shark Tank India</strong></span>
+          <span>As seen on <strong>Shark Tank India</strong></span>
         </li>
       </ul>
     </aside>
 
+    <section class="warehouse section" id="warehouse" aria-labelledby="warehouse-title">
+      <div class="wrap">
+        <div class="warehouse-head">
+          <p class="eyebrow">Our warehouse</p>
+          <h2 id="warehouse-title">Large inventory for retailers</h2>
+        </div>
+        <div class="warehouse-grid" id="warehouse-images"></div>
+      </div>
+    </section>
+
     <section class="wrap section catalogue" id="catalogue" aria-label="Product catalogue">
-      <div class="showcase" role="region" aria-roledescription="carousel" aria-labelledby="range-title">
+      <div class="showcase" id="range" role="region" aria-roledescription="carousel" aria-labelledby="range-title">
         <div class="showcase-head">
           <h2 id="range-title">Explore the range</h2>
           <div class="slider-controls">
-            <span id="slide-range" aria-live="polite" aria-atomic="true"></span>
-            <button class="icon-btn" id="slide-prev" aria-controls="product-slides" aria-label="Previous products" disabled><i data-icon="left"></i></button>
+            <span id="slide-range"></span>
+            <button class="icon-btn" id="slide-prev" aria-controls="product-slides" aria-label="Previous products"><i data-icon="left"></i></button>
             <button class="icon-btn" id="slide-next" aria-controls="product-slides" aria-label="Next products"><i data-icon="right"></i></button>
           </div>
         </div>
@@ -106,9 +120,8 @@
           <label class="category-picker"><select aria-label="Product category" id="categories"></select><i data-icon="more"></i></label>
         </div>
       </div>
-      <p class="selection-hint" id="selection-hint">Tap a product for details. Tick to enquire.</p>
       <div class="directory-body">
-        <table class="price-list" aria-labelledby="catalogue-title" aria-describedby="selection-hint">
+        <table class="price-list" aria-labelledby="catalogue-title">
           <thead><tr>
             <th scope="col">Product</th>
             <th scope="col" class="col-category">Category</th>
@@ -132,34 +145,21 @@
     </section>
 
     <section class="partner section" id="enquire" aria-labelledby="partner-title">
-      <div class="wrap partner-grid">
+      <div class="wrap">
         <div class="pitch">
-          <p class="eyebrow">Wholesale enquiries</p>
-          <h2 id="partner-title">Send an enquiry</h2>
-          <p>Our team can confirm trade prices, availability and delivery to your area.</p>
-          <div id="selection-summary"></div>
-          <a class="pitch-link" href="#prices" id="edit-selection">Choose products</a>
+          <h2 id="partner-title">Retailer enquiry</h2>
+          <a class="pitch-link" href="#prices"><span id="edit-selection">Choose products</span><i data-icon="up"></i></a>
         </div>
+        <div id="selection-summary"></div>
         <div class="form-panel">
-          <form id="business" autocomplete="off">
-            <h3>Your business details</h3>
-            <div class="sandbox-note"><i data-icon="info"></i>UI preview only. No SMS or enquiry will be sent.</div>
-            <fieldset><legend>Business type</legend>
-              <div class="role-buttons">
-                <label><input type="radio" name="role" value="Retailer" checked><i data-icon="shop"></i>Retailer</label>
-                <label><input type="radio" name="role" value="Distributor"><i data-icon="truck"></i>Distributor</label>
-              </div>
-            </fieldset>
+          <form id="business" autocomplete="off" aria-labelledby="partner-title">
+            <h3 class="form-heading">Store details</h3>
             <div class="fields">
               <label>Full name<input name="name" required maxlength="60" placeholder="Your name" pattern=".*\S.*"></label>
-              <label>Business name<input name="company" required maxlength="80" placeholder="Shop or company" pattern=".*\S.*"></label>
+              <label>Store name<input name="company" required maxlength="80" placeholder="Your store name" pattern=".*\S.*"></label>
               <label>Mobile number<span class="phone-field"><span>+91</span><input name="phone" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" title="Enter a 10-digit Indian mobile number" required maxlength="10" placeholder="10-digit number"></span></label>
               <label>PIN code<input name="pin" inputmode="numeric" required pattern="[1-9][0-9]{5}" maxlength="6" title="Enter a six-digit Indian PIN code" placeholder="6-digit PIN"></label>
-            </div>
-            <button type="submit" id="send-otp" class="btn dark wide">Send OTP <i data-icon="right"></i></button>
-            <div class="form-bottom">
-              <button type="button" class="text-link" id="fill-example">Use demo details</button>
-              <span><i data-icon="lock"></i>No payment required</span>
+              <button type="submit" id="send-otp" class="btn dark wide">Send OTP <i data-icon="right"></i></button>
             </div>
           </form>
           <div hidden id="receipt" role="status"></div>
@@ -167,26 +167,10 @@
       </div>
     </section>
 
-    <section class="warehouse section" id="warehouse" aria-labelledby="warehouse-title">
-      <div class="wrap">
-        <div class="section-head">
-          <div><p class="eyebrow">Behind the brand</p><h2 id="warehouse-title">Inside our warehouse</h2></div>
-          <button class="subaction" data-gallery="warehouse" data-index="0"><i data-icon="photos"></i>View all 5 photos</button>
-        </div>
-        <div class="warehouse-grid" id="warehouse-images"></div>
-      </div>
-    </section>
-
     <section class="media-strip" id="media" aria-label="Hoora in the media" aria-roledescription="carousel">
       <div class="media-window" id="media-window">
         <div class="media-track">
-          <ul class="media-logos" role="list">
-            <li style="--center:654"><span class="sr-only">Shark Tank India</span></li>
-            <li style="--center:1160"><span class="sr-only">Dailyhunt</span></li>
-            <li style="--center:1669"><span class="sr-only">StartupNews.fyi</span></li>
-            <li style="--center:2170"><span class="sr-only">ANI</span></li>
-            <li style="--center:2668"><span class="sr-only">ABP News</span></li>
-          </ul>
+          <ul class="media-logos" role="list"></ul>
         </div>
       </div>
       <button class="icon-btn" type="button" id="media-toggle" aria-controls="media-window" aria-label="Pause media slider" hidden></button>
@@ -194,27 +178,21 @@
 
     <section class="wrap section split faq" id="faq" aria-labelledby="faq-title">
       <div><p class="eyebrow">Buying from Hoora</p><h2 id="faq-title">Frequently asked questions</h2></div>
-      <div class="answers">
-        <details><summary>Can I enquire as a retailer or a distributor?</summary><p>Both are welcome. Choose your business type in the enquiry form. For distribution, enter the PIN code of the area you want to cover so the team can check availability.</p></details>
-        <details><summary>What is the minimum order quantity?</summary><p>The catalogue lists the minimum for each product. Select the products that interest you and discuss quantities with our team after your enquiry.</p></details>
-        <details><summary>How are wholesale prices and margins calculated?</summary><p>The sample wholesale price and MRP include GST and refer to the same unit. The margin is the difference between MRP and the wholesale price, divided by MRP. A lower selling price, freight and other costs will reduce your actual margin.</p></details>
-        <details><summary>Can you deliver to my PIN code?</summary><p>Include your business PIN code in the form so the team can check delivery options and freight for your area.</p></details>
-        <details><summary>Do I need to pay to send an enquiry?</summary><p>No. An enquiry starts a conversation with the sales team. You can review final rates, GST invoicing, payment and return terms before deciding whether to order.</p></details>
-      </div>
+      <div class="answers"></div>
     </section>
 
   </main>
-  <footer>
+  <footer id="footer">
     <div class="wrap">
       <div class="footer-top">
-        <a href="#top" class="brand inverted" aria-label="Hoora home"><img src="assets/brand/logo.png" width="600" height="161" alt="Hoora"></a>
-        <a href="mailto:help@hoora.in"><i data-icon="mail"></i>help@hoora.in</a>
-        <a href="tel:+919561242030"><i data-icon="phone"></i>+91 95612 42030</a>
-        <a href="https://shop.hoora.in/policies/contact-information" target="_blank" rel="noopener"><i data-icon="pin"></i>Nagpur, Maharashtra</a>
+        <a href="#top" class="brand inverted" aria-label="Hoora home"><img width="600" height="161" alt="Hoora"></a>
+        <a id="support-email"><i data-icon="mail"></i></a>
+        <a id="support-phone"><i data-icon="phone"></i></a>
+        <a id="support-address" target="_blank" rel="noopener"><i data-icon="pin"></i></a>
       </div>
       <div class="footer-bottom">
         <span>© 2026 Hoora Technologies Pvt. Ltd.</span>
-        <div><a href="https://shop.hoora.in/policies/privacy-policy" target="_blank" rel="noopener">Privacy policy</a><a href="https://shop.hoora.in/policies/terms-of-service" target="_blank" rel="noopener">Terms of service</a></div>
+        <div><a id="privacyUrl" target="_blank" rel="noopener">Privacy policy</a><a id="termsUrl" target="_blank" rel="noopener">Terms of service</a></div>
       </div>
     </div>
   </footer>

@@ -1,0 +1,117 @@
+.crm-analytics{
+  --ca-green:#06643e;
+  --ca-edge:#dde0e4;
+  width:100%;
+  min-width:0;
+  font-size:12.5px;
+  font-variant-numeric:tabular-nums;
+  container:analytics / inline-size;
+}
+.ca-toolbar,.ca-dates{display:flex;align-items:center;gap:6px}
+.ca-toolbar{padding:9px 14px;flex-wrap:wrap;border-bottom:1px solid var(--ca-edge);background:#fff}
+.ca-toolbar .btn,.ca-toolbar select,.ca-toolbar input[type=date]{
+  border-radius:5px;
+  min-height:31px;
+  height:31px;
+  line-height:1.15;
+  font-size:12.5px;
+  padding:4px 9px;
+}
+.ca-toolbar select{max-width:170px;text-overflow:ellipsis}
+.ca-toolbar .btn svg{width:14px;height:14px}
+.ca-toolbar [data-view]{margin-left:auto}
+.ca-toolbar [name=range]{font-weight:650}
+.ca-dates input[type=date]{width:129px;padding-inline:6px}
+.ca-dates span{color:var(--muted)}
+.ca-report{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;padding:11px 14px 18px}
+.ca-note,.ca-panel h2 small{font-size:12px;line-height:1.35;color:var(--muted);font-weight:450;letter-spacing:0}
+.ca-error{color:#ab301f}
+.ca-empty{padding:22px 10px;text-align:center;color:var(--muted)}
+.ca-summary,.ca-panel{background:#fff;border:1px solid var(--ca-edge);border-radius:6px;min-width:0}
+.ca-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0}
+.ca-summary div{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;padding:9px 13px;gap:3px 10px}
+.ca-summary div+div{border-left:1px solid var(--ca-edge)}
+.ca-summary dt{color:#555b62;font-weight:550;white-space:nowrap}
+.ca-summary dd{margin:0;font-size:16px;letter-spacing:-.02em;line-height:1.3;font-weight:740;overflow-wrap:anywhere}
+.ca-summary div:nth-child(n+2) dd{color:var(--ca-green)}
+.ca-report button{color:inherit;font-variant-numeric:tabular-nums;font-weight:inherit}
+.ca-report button:hover,.ca-report button:focus-visible{text-decoration:underline;text-underline-offset:3px}
+.ca-panel h2{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:3px 12px;font-size:13px;letter-spacing:-.01em;padding:9px 11px}
+.ca-scroll{overflow:auto;border-top:1px solid var(--ca-edge);border-radius:0 0 6px 6px;scrollbar-width:thin}
+.ca-scroll:focus-visible{outline-offset:-2px}
+.ca-scroll table{width:100%;border-spacing:0;border-collapse:separate;font-size:12.5px;text-align:right;line-height:1.28}
+.ca-scroll :is(th,td){padding:6px 9px;height:31px;background:#fff;vertical-align:middle;text-align:right}
+.ca-scroll tr>:not(:last-child){border-right:1px solid #eaebed}
+.ca-scroll tbody tr:not(:last-child)>*{border-bottom:1px solid #eaebed}
+.ca-scroll thead th{background:#f6f7f8;color:#50565d;font-weight:620;font-size:12px;border-bottom:1px solid var(--ca-edge)}
+.ca-scroll tbody th{font-weight:550}
+.ca-scroll tbody td{font-weight:570;white-space:nowrap}
+.ca-scroll tfoot :is(td,th){background:#fff9d8;border-top:1px solid #e6dc9d;font-weight:730}
+.ca-scroll tr>:first-child{position:sticky;left:0;z-index:1;text-align:left;overflow-wrap:anywhere}
+.ca-employees tr>:first-child{min-width:128px;max-width:190px}
+.ca-employees thead th{max-width:90px}
+.ca-scroll .ca-win{color:var(--ca-green)}
+.ca-scroll tbody .ca-win{background:#f3fbf6}
+.ca-scroll tbody tr:hover>*{background:#fffbed}
+.ca-scroll button{width:calc(100% + 18px);margin:-6px -9px;padding:6px 9px;min-height:30px;text-align:right}
+.ca-scroll button:focus-visible{outline-offset:-3px}
+.ca-zero{color:#858b91;font-weight:440}
+.ca-rate{display:flex;gap:5px;align-items:center;justify-content:space-between;min-width:87px}
+.ca-track{display:block;background:#e7eaec;border-radius:3px;flex:1;min-width:38px;max-width:96px;overflow:hidden}
+.ca-track i{display:block;background:#f4c919;height:5px;border-radius:3px}
+.ca-win .ca-track i{background:#199560}
+.ca-insights{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1fr) minmax(0,1.12fr);gap:12px;align-items:start}
+.ca-insights tr>:first-child{min-width:98px}
+.ca-insights .ca-rate{min-width:94px}
+.ca-ranking{max-height:311px}
+.ca-ranking thead th{position:sticky;top:0;z-index:1}
+.ca-ranking thead th:first-child{z-index:2}
+@container analytics (max-width:1050px){
+  .ca-insights{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ca-insights section:last-child{grid-column:1/-1}
+  .ca-summary div{flex-direction:column}
+}
+@container analytics (max-width:850px){
+  .ca-toolbar{display:grid;grid-template-columns:1fr 1fr auto;grid-template-areas:"range dates dates" "owner status reset" "view view view"}
+  .ca-toolbar [name=range]{grid-area:range}
+  .ca-toolbar .ca-dates{grid-area:dates}
+  .ca-toolbar [name=owner]{grid-area:owner}
+  .ca-toolbar [name=status]{grid-area:status}
+  .ca-toolbar [data-reset]{grid-area:reset}
+  .ca-toolbar [data-view]{grid-area:view}
+  .ca-toolbar select,.ca-toolbar input[type=date],.ca-toolbar .btn{max-width:none;width:100%;height:34px}
+}
+@container analytics (min-width:590px) and (max-width:850px){
+  .ca-toolbar{grid-template-columns:1fr 1fr auto auto;grid-template-areas:"range dates dates dates" "owner status reset view"}
+}
+@container analytics (max-width:690px){
+  .ca-insights{grid-template-columns:minmax(0,1fr)}
+  .ca-report,.ca-toolbar{padding:9px}
+  .ca-summary{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ca-summary div:nth-child(3){border-left:0}
+  .ca-summary div:nth-child(n+3){border-top:1px solid var(--ca-edge)}
+  .ca-summary div{padding:7px 10px;gap:1px}
+  .ca-employees tr>:first-child{min-width:110px;max-width:122px}
+}
+@container analytics (max-width:589px){
+  .ca-toolbar{grid-template-columns:repeat(2,minmax(0,1fr)) auto;grid-template-areas:"range range reset" "owner status view"}
+  .ca-custom .ca-toolbar{grid-template-areas:"range range reset" "dates dates dates" "owner status view"}
+  .crm-analytics:not(.ca-custom) .ca-dates{display:none}
+  .ca-toolbar .btn,.ca-toolbar select,.ca-toolbar input[type=date]{height:34px;padding-inline:6px;font-size:12px}
+  .ca-toolbar [data-view] svg{display:none}
+  .ca-report{gap:8px}
+  .ca-note{font-size:11px}
+  .ca-insights :is(th,td){padding-inline:6px}
+  .ca-insights button{width:calc(100% + 12px);margin-inline:-6px;padding-inline:6px}
+}
+
+/* Personal performance has no employee selection. */
+.ca-personal .ca-report button{text-decoration:underline;text-decoration-color:#b5bdc3;text-underline-offset:3px}
+.ca-personal .ca-report button:hover{text-decoration-color:currentColor}
+@container analytics (min-width:590px) and (max-width:850px){
+  .ca-personal .ca-toolbar{grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"range dates dates" "status reset view"}
+}
+@container analytics (max-width:589px){
+  .ca-personal .ca-toolbar{grid-template-areas:"range range reset" "status status view"}
+  .ca-personal.ca-custom .ca-toolbar{grid-template-areas:"range range reset" "dates dates dates" "status status view"}
+}

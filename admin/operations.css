@@ -1,0 +1,20 @@
+.ops-page{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.ops-page .toolbar,.ops-intro,.ops-version{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ops-intro,.ops-version{justify-content:space-between}
+.ops-intro{gap:18px}
+.ops-intro>div:first-child{flex:1 1 280px}
+.ops-intro .hint{margin:6px 0 0;max-width:65ch}
+.ops-page h2{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.ops-page .card-title{flex-wrap:wrap;gap:12px}
+.ops-version{padding:16px 22px;gap:8px}
+.ops-version+.ops-version,.ops-caption{border-top:1px solid #eceef0}
+.ops-version b{font-size:14px;letter-spacing:-.01em}
+.ops-version small{display:block;color:#6a7079;font-size:12px;margin-top:3px}
+.ops-caption{padding:14px 22px;margin:0}
+@media(max-width:560px){
+  .ops-intro{gap:14px}
+  .ops-page .btn{font-size:13px;padding-inline:11px}
+  .ops-version{padding-block:14px}
+  .ops-version .btn{font-size:12px}
+  .ops-page .card-title{gap:8px}
+}

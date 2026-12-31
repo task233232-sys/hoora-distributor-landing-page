@@ -6,6 +6,9 @@
 # Generated offline copy
 /Hoora-Wholesale.html
 
+# Private local drafts, version history and test enquiries
+/.hoora/
+
 # Local planning material, supplied originals and retired artwork
 /reference/
 /landing-page-structure.md

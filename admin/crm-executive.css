@@ -1,0 +1,41 @@
+/* Personal lead sheet: the name is the frozen column. */
+.my-grid{--index:0px}
+.my-grid .contact-cell a{gap:5px;min-height:30px}
+.my-grid .contact-cell a:first-child svg{color:#3e586e}
+.my-grid .contact-cell svg{width:15px;height:15px}
+.my-value,.my-match button span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.my-value{max-width:150px}
+.my-match{padding:0 14px 8px}
+.my-match button{display:flex;align-items:center;gap:6px;border-radius:5px;background:#fff7cd;border:1px solid #efdd83;padding:3px 7px;max-width:100%;font-size:12px;font-weight:570}
+.my-match button svg{width:13px;height:13px}
+.my-contact>div{margin-right:auto;min-width:0;overflow-wrap:anywhere}
+.my-contact b{font-size:16px;font-weight:680}
+.my-contact span{display:block;font-size:13px}
+.my-contact .btn:last-child svg{color:#128651}
+.my-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 15px;margin:0;padding:11px 0 0;border-top:1px solid var(--rule)}
+.my-details div:last-child{grid-column:1/-1}
+.my-details dt{color:var(--muted);font-size:12px}
+.my-details dd{font-size:13px;font-weight:560;overflow-wrap:anywhere;margin:1px 0 0}
+.my-products{padding-block:10px;border-bottom:1px solid var(--rule)}
+.my-products p{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:6px;font-size:13px}
+.my-products small{text-align:right}
+@media(max-width:700px){
+  .my-grid .lead-table .col-name{width:clamp(100px,calc(100vw - 266px),175px)}
+  .my-grid .lead-table .col-phone{display:flex;width:68px;padding-inline:2px;justify-content:center}
+  .my-grid .lead-table .col-phone button{justify-content:center}
+  .my-grid .contact-cell{gap:0}
+  .my-grid .contact-cell a{width:32px;height:38px;justify-content:center}
+  .my-grid .contact-cell a span{display:none}
+  .my-grid .contact-cell svg{width:17px;height:17px}
+  .my-grid .lead-table .col-status{width:105px}
+  .my-grid .lead-table .col-followUp{width:93px}
+  .my-grid .lead-table .lead-link b{max-width:100%}
+  .my-grid .lead-table .editable{max-width:100%}
+  .my-match{padding:0 7px 6px}
+  .my-contact>div{flex:1 0 100%}
+  .my-contact .btn{flex:1}
+}
+@media(max-width:365px){
+  .my-grid .lead-table .col-phone{display:none}
+  .my-grid .lead-table .col-name{width:calc(100vw - 198px)}
+}

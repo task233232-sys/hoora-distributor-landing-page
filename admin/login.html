@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Sign in · Hoora</title>
+  <link rel="preload" as="font" href="/assets/fonts/dm-sans.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/admin/login.css">
+  <script type="module" src="/admin/login.js"></script>
+</head>
+<body>
+  <main>
+    <div class="cover" aria-hidden="true">
+      <div class="eyebrow">Hoora Auto Care</div>
+      <strong>Sales <span>CRM</span></strong>
+      <img src="/assets/products/hoora-lineup.jpg" alt="">
+    </div>
+    <section>
+      <div class="logo"><img src="/assets/brand/logo.png" width="104" height="28" alt="Hoora"><span>Sales CRM</span></div>
+      <h1>Sign in</h1>
+      <p id="intro">Opening your workspace… If you opened the HTML file directly, <a href="http://127.0.0.1:8041/admin/login.html">open the local sign-in page</a>.</p>
+      <form hidden method="post">
+        <label for="username">Username</label>
+        <input id="username" name="username" autocomplete="username" spellcheck="false" autocapitalize="none" required maxlength="120">
+        <div id="fields"></div>
+        <div role="alert" id="error"></div>
+        <button type="submit">Sign in</button>
+      </form>
+      <button type="button" id="sign-out" hidden>Sign out</button>
+      <p id="help"></p>
+      <noscript>Enable JavaScript to sign in.</noscript>
+    </section>
+  </main>
+</body>
+</html>

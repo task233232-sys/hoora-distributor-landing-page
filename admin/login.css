@@ -1,0 +1,43 @@
+@font-face{font-family:DM;src:url(/assets/fonts/dm-sans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{background:#f4f5f7;color:#17191d;font:14px/1.45 DM,system-ui,sans-serif}
+body{margin:0;display:grid;place-items:center;min-height:100dvh;padding:24px}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(345px,1fr);width:min(848px,100%);background:white;border-radius:20px;overflow:hidden;box-shadow:0 10px 44px #15181d0e,0 0 0 1px #171a1e0b}
+.cover{background:#050505;display:flex;flex-direction:column;justify-content:center;color:white;padding:36px 0 24px}
+.cover .eyebrow{margin:0 8%;text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:720;color:#ffda12;display:flex;gap:10px;align-items:center}
+.eyebrow:before{content:'';width:24px;height:2px;background:currentColor}
+.cover strong{margin:10px 8% 22px;font-weight:770;font-size:clamp(36px,6vw,58px);letter-spacing:-.055em;line-height:1}
+.cover strong span{color:#ffda12}
+.cover img{display:block;width:100%;mask-image:linear-gradient(transparent,#000 7%,#000 93%,transparent)}
+section{align-self:center;padding:38px clamp(24px,4vw,45px)}
+.logo{display:flex;align-items:center;gap:13px;margin-bottom:27px}
+.logo span{display:none;border-left:1px solid #ddd;font-weight:680;letter-spacing:-.02em;padding-left:13px}
+h1{font-size:27px;letter-spacing:-.045em;line-height:1.2;margin:0 0 6px;font-weight:730}
+p{margin:0;color:#666c76;font-size:13px}
+form{margin-top:20px}
+label{display:block;font-size:13px;font-weight:620;margin:13px 0 5px}
+input,button{width:100%;border:0;border-radius:8px;font:inherit}
+input{height:42px;padding:9px 12px;border:1px solid #ccd1d8;background:white;color:inherit;min-width:0}
+input:read-only{background:#f4f5f7;color:#505865}
+.secret{position:relative}
+.secret input{padding-right:58px}
+button{cursor:pointer;font-weight:670;color:inherit}
+button:focus-visible,input:focus{outline:2px solid #b08c05;outline-offset:1px}
+.secret button{position:absolute;inset:1px 1px 1px auto;width:54px;color:#484f59;font-size:12px;background:transparent}
+button[type=submit]{background:#ffda12;padding:12px;margin-top:20px;font-size:14px}
+button[type=submit]:hover{background:#ffce00}
+button:disabled{opacity:.6;cursor:wait}
+#error:not(:empty){color:#a12029;padding:8px 0 0;font-size:13px}
+#help:not(:empty){font-size:12px;text-align:center;margin-top:16px}
+#sign-out{font-size:13px;background:transparent;text-decoration:underline;margin-top:14px}
+@media(max-width:700px){
+  body{padding:16px;align-items:start;padding-top:max(22px,9vh)}
+  main{display:block;max-width:420px;border-radius:14px}
+  .cover{display:none}
+  .logo span{display:block}
+  .logo{margin-bottom:24px}
+  section{padding:29px 22px}
+  input{font-size:16px;height:44px}
+}
+@media(max-height:600px){body{padding:12px}section{padding-block:22px}.logo{margin-bottom:17px}}

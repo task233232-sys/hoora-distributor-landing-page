@@ -27,7 +27,7 @@ iframe{display:block;border:none;background:#fff;transform-origin:0 0}
 </head>
 <body>
 <header>
-  <span>Hoora trade catalogue</span>
+  <span>Hoora wholesale catalogue</span>
   <nav aria-label="Layout preview">
     <button data-size="mobile"><svg viewBox="0 0 24 24"><rect x="5" y="1.5" width="14" height="21" rx="2"/><path d="M11 19h2"/></svg>Mobile</button>
     <button data-size="desktop"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-5 0h10"/></svg>Desktop</button>
@@ -47,7 +47,7 @@ function resize(){
   const doc=frame.contentDocument;
   const head=doc?.querySelector('header');
   const switched=document.body.classList.contains('mobile')!==mobile;
-  const visibleSection=switched&&head&&[...doc.querySelectorAll('main > section, #prices')].reverse()
+  const visibleSection=switched&&head&&[...doc.querySelectorAll('main > section, #trust, #prices')].reverse()
     .find(section=>section.getBoundingClientRect().top<=(section.id==='media'?frame.clientHeight*.42:head.offsetHeight+(section.id==='prices'?30:6)));
   const width=mobile?(w>430?390:w):Math.max(1280,w);
   const scale=mobile && w>430 ? Math.min(1,Math.max(.64,(h-gutter)/760)) : Math.min(1,w/width);
@@ -67,7 +67,7 @@ window.addEventListener('resize',resize);
 window.addEventListener('hashchange',resize);
 resize();
 const section=new URLSearchParams(location.search).get('section');
-frame.src='index.html'+(['catalogue','prices','media','warehouse'].includes(section)?'#'+section:'');
+frame.src='index.html'+(['trust','warehouse','catalogue','prices','enquire','media'].includes(section)?'#'+section:'');
 document.querySelector('header a').href=frame.src;
 </script>
 </body>
